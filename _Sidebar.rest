@@ -1,0 +1,8 @@
+- `Home`_
+- `Repository Map`_
+- `Wiki Contributor Guide`_
+
+
+.. _Home: https://github.com/vegastrike/Vega-Strike-Engine-Source/wiki
+.. _Repository Map: https://github.com/vegastrike/Vega-Strike-Engine-Source/wiki/Repository-Map
+.. _Wiki Contributor Guide: https://github.com/vegastrike/Vega-Strike-Engine-Source/wiki/Wiki-Contributor-Guidelines
