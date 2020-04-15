@@ -9,5 +9,5 @@ authoritative source.
 Vega Strike has a number of Git Hub repositories in various states.
 Please see the `Repository Map`_ for details.
 
-.. _Wiki Contributor's Guidelines: ./WikiContributorGuidelines.rst
-.. _Repository Map: ./RepositoryMap.rst
+.. _Wiki Contributor's Guidelines: ./WikiContributorGuidelines
+.. _Repository Map: ./RepositoryMap
