@@ -1,0 +1,58 @@
+==================================
+Vega Strike Git Hub Repository Map
+==================================
+
+The following is an outline of the various `Vega Strike Organization Git Hub Repostories`_:
+
+- `Vega Strike Source Engine`_ : The core game engine
+- Assets:
+  - `Asset Masters`_ : TBD
+  - `Asset Production`_ : A game playable set of assets (current)
+  - `Localization`_ : An old attempt data for adding localization support to Vega Strike (not current)
+- Documentation:
+  - `Vega Strike Universe Canon`_ : TBD
+  - `Vega Strike Design Documents`_ : TBD
+  - `User Documentation`_ : TBD
+- Platform Specific Repositories:
+
+  - Mac OS X:
+
+    - `Platform Specific Mac`_ : TBD
+    - `Testing Mac`_ : Mac OS X testing artifacts
+
+  - 32-bit Windows:
+
+    - `Platform Specific Win32`_ : TBD
+    - `Testing Win32`_ : Windows 32 testing artifacts
+
+  - 64-bit Windows:
+
+    - `Platform Specific Win64`_ : TBD
+    - `Testing Win64`_ : Windows 64 testing artifacts
+
+- Services:
+
+  - `Account Management`_ : TBD
+
+- Tooling:
+
+  - `Tools`_ : TBD
+  - `Build Management`_ : TBD
+
+.. _Vega Strike Organization Git Hub Repostories: https://github.com/vegastrike/
+.. _Vega Strike Source Engine: https://github.com/vegastrike/Vega-Strike-Engine-Source
+.. _Vega Strike Universe Canon: https://github.com/vegastrike/Vega-Strike-Universe-Canon
+.. _Asset Masters: https://github.com/vegastrike/Assets-Masters
+.. _Asset Production: https://github.com/vegastrike/Assets-Production
+.. _Vega Strike Design Documents: https://github.com/vegastrike/VS-Design-Docs
+.. _Testing Win64: https://github.com/vegastrike/Testing-Win64
+.. _Testing Win32: https://github.com/vegastrike/Testing-Win32
+.. _Testing Mac: https://github.com/vegastrike/Testing-Mac
+.. _Platform Specific Win32: https://github.com/vegastrike/Platform-Specific-Win32
+.. _Platform Specific Win64: https://github.com/vegastrike/Platform-Specific-Win64
+.. _Platform Specific Mac: https://github.com/vegastrike/Platform-Specific-Mac
+.. _Account Management: https://github.com/vegastrike/Account-Management
+.. _Tools: https://github.com/vegastrike/Tools
+.. _Build Management: https://github.com/vegastrike/Build-Management
+.. _Localization: https://github.com/vegastrike/Localization
+.. _User Documentation: https://github.com/vegastrike/User-Documentation
