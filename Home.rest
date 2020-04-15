@@ -1,1 +1,13 @@
-Welcome to the Vega-Strike-Engine-Source wiki!
+==============================================
+Welcome to the Vega-Strike-Engine-Source Wiki!
+==============================================
+
+Welcome to the VegaStrike Wiki, a user-edited manual and development guide for users and developers of the open source VegaStrike Game Engine.
+Feel free to edit or add pages you feel are necessary in line with the `Wiki Contributor's Guidelines`_, and please only add data from an
+authoritative source.
+
+Vega Strike has a number of Git Hub repositories in various states.
+Please see the `Repository Map`_ for details.
+
+.. _Wiki Contributor's Guidelines: ./WikiContributorGuidelines.rst
+.. _Repository Map: ./RepositoryMap.rst
