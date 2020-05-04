@@ -3,6 +3,7 @@
 - `Wiki Contributor Guide`_
 - `Pull Request Validation`_
 - `Community Meetings Notes`_
+- `Road Map`_
 
 
 .. _Home: https://github.com/vegastrike/Vega-Strike-Engine-Source/wiki
@@ -10,3 +11,4 @@
 .. _Wiki Contributor Guide: https://github.com/vegastrike/Vega-Strike-Engine-Source/wiki/Wiki-Contributor-Guidelines
 .. _Pull Request Validation: https://github.com/vegastrike/Vega-Strike-Engine-Source/wiki/Pull-Request-Validation
 .. _Community Meetings Notes: https://github.com/vegastrike/Vega-Strike-Engine-Source/wiki/Community-Meeting
+.. _Road Map: https://github.com/vegastrike/Vega-Strike-Engine-Source/wiki/Release-Road-Map
