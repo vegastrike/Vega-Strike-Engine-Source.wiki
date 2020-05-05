@@ -6,5 +6,5 @@
 ## game modification tools
 - [ ] mission editor  
 - [ ] system editor  
-- [ ] univers editor  
+- [ ] universe editor  
 
