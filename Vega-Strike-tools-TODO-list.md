@@ -1,9 +1,10 @@
-# Vega Strike tools TODO list
+# Vega Strike tools TODO list  
 
 ## art tools
-[ ] blender import/export
+[ ] blender import/export  
 
 ## game modification tools
-[ ] mission editor
-[ ] system editor
-[ ] univers editor
+[ ] mission editor  
+[ ] system editor  
+[ ] univers editor  
+
