@@ -9,7 +9,7 @@
 - working status: working but need to convert to python3
 - Language: python2
 - source: https://github.com/vegastrike/Tools/tree/master/modtools/UnitConverter
-- description: this utility edit the content of units.csv
+- description: asset pipeline tool to convert models (exported from blender) from obj to VS bxfm format.
 
 ## UnitSummariser
 - working status: working but need to convert to python3
