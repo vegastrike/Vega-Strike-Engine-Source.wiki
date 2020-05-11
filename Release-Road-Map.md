@@ -38,3 +38,15 @@ Goals:
 
 Notes:
 - This will need to be paired with a release of our Asset Repositories that have also been upgraded to support Py3.
+
+## Release 0.9.0
+[Milestone](https://github.com/vegastrike/Vega-Strike-Engine-Source/milestone/5)
+Theme: TBD
+
+Goals:
+- TBD
+- General improvements
+- More refactoring
+
+Notes:
+- TBD
