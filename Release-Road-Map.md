@@ -4,6 +4,10 @@ To help all understand our release targets, the following outlines what we are a
 
 At this time this is not a strict road map. That is, we will not reject work from future targets while working on earlier targets unless it blocks our effort on the existing targets. If a future target gets completed earlier then we may update the road map and related milestones to reflect that it will fall under an earlier release.
 
+## Backlog
+[Milestone](https://github.com/vegastrike/Vega-Strike-Engine-Source/milestone/4)
+Additional work we'd like to do but has not been assigned to a release target yet.
+
 ## Release 0.6.0
 [Milestone](https://github.com/vegastrike/Vega-Strike-Engine-Source/milestone/1)
 Theme: Resurrecting Vega Strike - We Can Release!
