@@ -1,4 +1,4 @@
-# To convert a VSFileSystem::vs_dprintf() call to the Boost logging way:
+## To convert a VSFileSystem::vs_dprintf() call to the Boost logging way:
 
 1. Replace the text `VSFileSystem::vs_dprintf` with `BOOST_LOG_TRIVIAL`.
 2. Change the following parentheses from wrapping the entire rest of what follows on the line, to wrapping only the log level. Said log level should be one of: `info` (for debug level 1); `debug` (for debug level 2); or `trace` (for debug level 3).
