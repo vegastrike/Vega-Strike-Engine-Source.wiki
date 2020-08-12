@@ -51,6 +51,8 @@ Goals:
 - TBD
 - General improvements
 - More refactoring
+- Officially reverse the relationship between the Vega Strike Engine (https://github.com/vegastrike/Vega-Strike-Engine-Source) and Game Assets for Vega Strike: UtCS.
+  - Vega Strike Engine and Assets will be able to be released on separate intervals after this.
 
 Notes:
 - TBD
