@@ -6,13 +6,17 @@ The following is an outline of the various `Vega Strike Organization Git Hub Rep
 
 - `Vega Strike Source Engine`_ : The core game engine
 - Assets:
+
   - `Asset Masters`_ : TBD
   - `Asset Production`_ : A game playable set of assets (current)
   - `Localization`_ : An old attempt data for adding localization support to Vega Strike (not current)
+
 - Documentation:
+
   - `Vega Strike Universe Canon`_ : TBD
   - `Vega Strike Design Documents`_ : TBD
   - `User Documentation`_ : TBD
+
 - Platform Specific Repositories:
 
   - Mac OS X:
