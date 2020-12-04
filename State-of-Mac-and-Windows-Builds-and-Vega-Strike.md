@@ -33,4 +33,5 @@ We are aiming to support several compilers: clang, gcc, and Visual Studios. Whil
 We do have issues set aside to track the progress on Windows and Mac:
 
 [Windows Build Issue Tracker](https://github.com/vegastrike/Vega-Strike-Engine-Source/issues/53)
+
 [Mac Build Issue Tracker](https://github.com/vegastrike/Vega-Strike-Engine-Source/issues/78)
