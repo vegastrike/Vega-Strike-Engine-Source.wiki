@@ -27,3 +27,10 @@ Linux and Mac are easily supportable via the GCC suite. However, for fully nativ
 Today Vega Strike makes more use of C++11 where previously it used C++0x. This also means a C++11 Visual Studios compiler is required, which leaves us with a target of using Visual Studios 2017 and updating the code for compliance.
 
 We are aiming to support several compilers: clang, gcc, and Visual Studios. While gcc and clang both support Linux and Mac, each platform has its preferred compiler (Linux - gcc, Mac - clang). There are methods of using either gcc or clang for Windows; however, for the best experience and integration using Visual Studios is the best option. Additionally, by using all three major compilers we also raise the bar on the quality of the code as each will raise different issues and by fixing the issues we make the code better for everyone.
+
+## Issues
+
+We do have issues set aside to track the progress on Windows and Mac:
+
+[Windows Build Issue Tracker](https://github.com/vegastrike/Vega-Strike-Engine-Source/issues/53)
+[Mac Build Issue Tracker](https://github.com/vegastrike/Vega-Strike-Engine-Source/issues/78)
