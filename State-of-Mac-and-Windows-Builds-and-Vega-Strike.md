@@ -22,11 +22,11 @@ We've looked at using Circle-CI, however there are some limitations there that p
 
 ## Tooling
 
-Linux and Mac are easily supportable via the GCC suite. However, for fully native builds it is best to use Visual Studios and build on Windows itself. Vega Strike was last compiled successfully before Visual Studios 2015 was released; there have been numerous changes to the compilers.
+Linux and Mac are easily supportable via the GCC suite. However, for fully native builds it is best to use Visual Studio and build on Windows itself. Vega Strike was last compiled successfully before Visual Studio 2015 was released; there have been numerous changes to the compilers.
 
-Today Vega Strike makes more use of C++11 where previously it used C++0x. This also means a C++11 Visual Studios compiler is required, which leaves us with a target of using Visual Studios 2017 and updating the code for compliance.
+Today Vega Strike makes more use of C++11 where previously it used C++0x. This also means a C++11 Visual Studio compiler is required, which leaves us with a target of using Visual Studio 2017 and updating the code for compliance.
 
-We are aiming to support several compilers: clang, gcc, and Visual Studios. While gcc and clang both support Linux and Mac, each platform has its preferred compiler (Linux - gcc, Mac - clang). There are methods of using either gcc or clang for Windows; however, for the best experience and integration using Visual Studios is the best option. Additionally, by using all three major compilers we also raise the bar on the quality of the code as each will raise different issues and by fixing the issues we make the code better for everyone.
+We are aiming to support several compilers: clang, gcc, and Visual Studio. While gcc and clang both support Linux and Mac, each platform has its preferred compiler (Linux - gcc, Mac - clang). There are methods of using either gcc or clang for Windows; however, for the best experience and integration using Visual Studio is the best option. Additionally, by using all three major compilers we also raise the bar on the quality of the code as each will raise different issues and by fixing the issues we make the code better for everyone.
 
 ## Issues
 
