@@ -11,8 +11,9 @@ Due to that, we want to make sure that everything that enters the master passes 
 
 ## Local validation
 
-As part of the validation, the author of the changes should run the game and do the actions described below. Starting a new game, and completing these steps in this order should take around 5-10 minutes.
+As part of the validation, the author of the changes should run the game and do the actions described below. Starting a new game, and completing these steps in this order should take around 10-15 minutes.
 
+- From the Main Menu, view the Introduction and the Credits, and verify the Vega Strike version number(s) displayed on each.
 - Basic flight.
 - Docking to a planet.
 - On planet actions:
@@ -27,6 +28,7 @@ As part of the validation, the author of the changes should run the game and do 
 - SPEC flight.
 - A jump to a different system.
 - Docking to a non-planet location (mining base, etc).
+- Buy a ship. (If necessary, edit a save file to give yourself enough credits to do so.)
 
 ## Areas of interest
 
