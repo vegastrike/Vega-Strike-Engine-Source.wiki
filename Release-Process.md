@@ -12,7 +12,7 @@ NOTE: All alpha, beta, etc releases should be marked as `pre-release` in GitHub.
 * All supported platforms for the release have a build
 * All supported distributions for a platform have a build
 * All targets are met for the release
-5. Once `3` is met, start cutting the `beta` releases (f.e `0.7.0-beta1`)
+5. Once `4` is met, start cutting the `beta` releases (f.e `0.7.0-beta1`)
 6. We continue on the `beta` series until we can confirm:
 * All agreed issues are fixed
 * All targets for the release are met and confirmed functional
