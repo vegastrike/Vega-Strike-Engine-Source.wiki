@@ -11,10 +11,9 @@ NOTE: All alpha, beta, etc releases should be marked as `pre-release` in GitHub.
 * The version of the software is confirmed to match the branch.
 * All supported platforms for the release have a build
 * All supported distributions for a platform have a build
-* All targets are met for the release
+* All items are on the release's Project board are either completed or deferred.
 5. Once `4` is met, start cutting the `beta` releases (f.e `0.7.0-beta1`)
 6. We continue on the `beta` series until we can confirm:
-* All agreed issues are fixed
-* All targets for the release are met and confirmed functional
+* All agreed issues are fixed, or documented and deferred.
 * All platforms and distributions have been play tested
 7. Cut the final release (f.e `0.7.0`) as a normal release (`pre-release` remains unchecked in GitHub).
