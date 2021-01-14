@@ -32,14 +32,18 @@ For example, Ubuntu 16.04 LTS provides the GCC 5.3 compiler therefore our code m
 Vega Strike currently supports the following platforms:
 
 - Linux Distributions:
+  - Debian
+    - Long Term Support: (Debian 9) Stretch
+    - Current: (Debian 10) Buster
   - Ubuntu LTS release:
     - Ubuntu 16.04 LTS
     - Ubuntu 18.04 LTS
     - Ubuntu 20.04 LTS (No CI yet)
   - Fedora
-    - 31 (No CI yet)
     - 32 (No CI yet)
     - 33 (No CI yet)
+  - OpenSuSe
+    - Leap
 - Mac OS X
   - 10.13 - High Sierra (In Progress)
   - 10.14 - Mojave (In Progress)
@@ -47,6 +51,8 @@ Vega Strike currently supports the following platforms:
 - Windows 10 (In Progress)
 
 Platforms not above listed here will be supported on a best-effort basis. Please see [#40](https://github.com/vegastrike/Vega-Strike-Engine-Source/issues/40) for more info.
+
+Our [CI System](https://github.com/vegastrike/Vega-Strike-Engine-Source/blob/master/.github/workflows/gh-actions-pr.yml) also needs to be kept in sync with what we list above as best possible.
 
 ## Platform Deprecation Policy
 
