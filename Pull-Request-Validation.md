@@ -7,7 +7,7 @@ Due to that, we want to make sure that everything that enters the master passes 
 
 - Local validation (as describe below).
 - Pull Request approval at least by one core developer.
-- Travis CI pass.
+- CI pass.
 
 ## Local validation
 
