@@ -8,41 +8,22 @@ At this time this is not a strict road map. That is, we will not reject work fro
 [Milestone](https://github.com/vegastrike/Vega-Strike-Engine-Source/milestone/4)
 Additional work we'd like to do but has not been assigned to a release target yet.
 
-## Release 0.6.0 (Completed)
-[Milestone](https://github.com/vegastrike/Vega-Strike-Engine-Source/milestone/1)
-Theme: Resurrecting Vega Strike - We Can Release!
+## Future Themes
+- Migrate portions of the VS:UtCS Python modules into the Game Engine that are helpful for building out the Python functionality (example: GUI.py)
+- Officially reverse the relationship between the Vega Strike Engine (https://github.com/vegastrike/Vega-Strike-Engine-Source) and Game Assets for Vega Strike: UtCS.
+  - Vega Strike Engine and Assets will be able to be released on separate intervals after this.
 
-Minor release, to get things going.
-
-Goals:
-- Release Linux and MacOS binaries, to begin receiving feedback from users.
-- Release source code that compiles cleanly.
-
-Notes:
-- If Windows compilation will be fixed/figured out in the near time, a subsequent release from this branch will be made with Windows binaries.
-- Big changes and refactorings will be in future releases.
-
-## Release 0.7.0 (Completed)
-[Milestone](https://github.com/vegastrike/Vega-Strike-Engine-Source/milestone/2)
-Theme: Removing Code
+## Release 0.10.0
+[Milestone]() TDB
+Theme: TBD
 
 Goals:
-- drop networking support
-- remove unnecessary code
-- get things under a big better management
+- TBD
+- General improvements
+- More refactoring
 
 Notes:
-
-## Release 0.8.0 (In-progress)
-[Milestone](https://github.com/vegastrike/Vega-Strike-Engine-Source/milestone/3)
-Theme: Moving from Python 2 to Python 3
-
-Goals:
-- Update the Vega Strike Engine to use Python 3
-- Prevent game from crashing on Saved Games that don't parse to Unicode correctly (#149)
-
-Notes:
-- This will need to be paired with a release of our Asset Repositories that have also been upgraded to support Py3.
+- TBD
 
 ## Release 0.9.0
 [Milestone](https://github.com/vegastrike/Vega-Strike-Engine-Source/milestone/5)
@@ -56,19 +37,38 @@ Goals:
 Notes:
 - This will need to be paired with a release of our Asset Repositories that have also been upgraded to support Py3.
 
-## Release 0.10.0
-[Milestone]() TDB
-Theme: TBD
+## Release 0.8.0 (In-progress)
+[Milestone](https://github.com/vegastrike/Vega-Strike-Engine-Source/milestone/3)
+Theme: Moving from Python 2 to Python 3
 
 Goals:
-- TBD
-- General improvements
-- More refactoring
-- Officially reverse the relationship between the Vega Strike Engine (https://github.com/vegastrike/Vega-Strike-Engine-Source) and Game Assets for Vega Strike: UtCS.
-  - Vega Strike Engine and Assets will be able to be released on separate intervals after this.
+- Update the Vega Strike Engine to use Python 3
+- Prevent game from crashing on Saved Games that don't parse to Unicode correctly (#149)
 
 Notes:
-- TBD
+- This will need to be paired with a release of our Asset Repositories that have also been upgraded to support Py3.
 
-## Future Goals
-- Migrate portions of the VS:UtCS Python modules into the Game Engine that are helpful for building out the Python functionality (example: GUI.py)
+## Release 0.7.0 (Completed)
+[Milestone](https://github.com/vegastrike/Vega-Strike-Engine-Source/milestone/2)
+Theme: Removing Code
+
+Goals:
+- drop networking support
+- remove unnecessary code
+- get things under a big better management
+
+Notes:
+
+## Release 0.6.0 (Completed)
+[Milestone](https://github.com/vegastrike/Vega-Strike-Engine-Source/milestone/1)
+Theme: Resurrecting Vega Strike - We Can Release!
+
+Minor release, to get things going.
+
+Goals:
+- Release Linux and MacOS binaries, to begin receiving feedback from users.
+- Release source code that compiles cleanly.
+
+Notes:
+- If Windows compilation will be fixed/figured out in the near time, a subsequent release from this branch will be made with Windows binaries.
+- Big changes and refactorings will be in future releases.
