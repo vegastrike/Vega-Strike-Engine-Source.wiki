@@ -45,6 +45,17 @@ Notes:
 
 ## Release 0.9.0
 [Milestone](https://github.com/vegastrike/Vega-Strike-Engine-Source/milestone/5)
+Theme: Error Handling
+
+Goals:
+- Start building error handling on the C/C++ side; possibly expose it to the Python side (though that may get delayed to 0.10.0)
+- General improvements
+- More refactoring
+
+Notes:
+
+## Release 0.10.0
+[Milestone]() TDB
 Theme: TBD
 
 Goals:
