@@ -11,7 +11,26 @@ Due to that, we want to make sure that everything that enters the master passes 
 
 ## Local validation
 
-As part of the validation, the author of the changes should run the game and do the actions described below. Starting a new game, and completing these steps in this order should take around 10-15 minutes.
+As part of validation it is important to demonstrate that the issue is fixed or the feature exercised. This can take shape in several forms:
+- specific testing where a clear, present, demonstrable test can be provided
+- unit test showing the exercise of the explicit code
+- play test (see below) that demonstrates the feature/issue
+- build test when things directly impact how the build functions or some part of the build is generated
+
+In many cases these can be very specific to a given function or ability, and currently there are no unit tests available.
+As unit tests become more prevalent then other forms of testing will be less necessary.
+
+At this time, however, we primarily depend on the Play Test method. Deviations from this are acceptable but must be outlined in the PR so others can reproduce what was done so that it can be verified independently of the PR submitter. If you are unable to do this test yourself, but feel that a Play Test won't be able to demonstrate what the PR is about then please outline the kind of test necessary for someone to validate it. 
+
+### Play Tests
+
+Play Test are a forum of integration test to show that the code is working properly. There can be many forums of play testing. For instance, if one is working on Jump Points, then the play tests should involve lots of usage of jump points. The below outlines our standardized play test that should over most use cases. If the change requires something that deviates from this then (1) please do this basic test, and (2) please document additional steps that are required to test the change.
+
+NOTE: If there are common patterns in the additional steps then the standardized play test will be updated to reflect those additional requirements.
+
+#### Basic Play Test
+
+The author of the changes should run the game and do the actions described below. Starting a new game, and completing these steps in this order should take around 10-15 minutes.
 
 - From the Main Menu, view the Introduction and the Credits, and verify the Vega Strike version number(s) displayed on each.
 - Basic flight.
