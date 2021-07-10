@@ -24,7 +24,7 @@ At this time, however, we primarily depend on the Play Test method. Deviations f
 
 ### Play Tests
 
-Play Test are a forum of integration test to show that the code is working properly. There can be many forums of play testing. For instance, if one is working on Jump Points, then the play tests should involve lots of usage of jump points. The below outlines our standardized play test that should over most use cases. If the change requires something that deviates from this then (1) please do this basic test, and (2) please document additional steps that are required to test the change.
+Play Test are a form of integration test to show that the code is working properly. There can be many forms of play testing. For instance, if one is working on Jump Points, then the play tests should involve lots of usage of jump points. The below outlines our standardized play test that should over most use cases. If the change requires something that deviates from this then (1) please do this basic test, and (2) please document additional steps that are required to test the change.
 
 NOTE: If there are common patterns in the additional steps then the standardized play test will be updated to reflect those additional requirements.
 
