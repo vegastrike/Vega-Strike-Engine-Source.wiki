@@ -33,6 +33,7 @@ NOTE: If there are common patterns in the additional steps then the standardized
 The author of the changes should run the game and do the actions described below. Starting a new game, and completing these steps in this order should take around 10-15 minutes.
 
 - From the Main Menu, view the Introduction and the Credits, and verify the Vega Strike version number(s) displayed on each.
+- From the Main Menu, start a new Campaign.
 - Basic flight.
 - Docking to a planet.
 - On planet actions:
@@ -48,6 +49,12 @@ The author of the changes should run the game and do the actions described below
 - A jump to a different system.
 - Docking to a non-planet location (mining base, etc).
 - Buy a ship. (If necessary, edit a save file to give yourself enough credits to do so.)
+- Save the game again.
+- Upgrade your new ship.
+- Save once more.
+- Purposely die, and then make sure you can respawn and continue playing without the game crashing or anything.
+- Quit Vega Strike. Make sure it doesn't segfault on exit.
+- Launch Vega Strike again. This time, from the Main Menu, choose Load, and load a previously saved game. Continue where you left off.
 
 ## Areas of interest
 
