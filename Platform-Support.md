@@ -22,7 +22,7 @@ Vega Strike currently supports the following compiler environments:
 - XCode (Clang on Mac OS X)
   - Version: TBD
 - Microsoft Visual C/C++:
-  - MSVC 15 2017: In Progress
+  - MSVC 16 2019, targeting x86_64
 
 Compiler version requirements will generally be decided according to the oldest platform supported and the compilers available on it.
 For example, Ubuntu 16.04 LTS provides the GCC 5.3 compiler therefore our code must be compatible with GCC 5.3 even if newer compilers have nifty features we might like.  
@@ -33,22 +33,30 @@ Vega Strike currently supports the following platforms:
 
 - Linux Distributions:
   - Debian
-    - Long Term Support: (Debian 9) Stretch
-    - Current: (Debian 10) Buster
-  - Ubuntu LTS release:
-    - Ubuntu 16.04 LTS
-    - Ubuntu 18.04 LTS
-    - Ubuntu 20.04 LTS (No CI yet)
+    - Debian 10 ("buster")
+    - Debian 11 ("bullseye")
+  - Ubuntu
+    - Ubuntu 18.04 LTS ("Bionic")
+    - Ubuntu 20.04 LTS ("Focal")
+    - Ubuntu 20.10 ("Groovy")
+    - Ubuntu 21.04 ("Hirsute")
+  - Linux Mint 20
   - Fedora
-    - 32 (No CI yet)
-    - 33 (No CI yet)
+    - 32
+    - 33
+    - 34
+  - RedHat
+    - RHEL 8
+  - RockyLinux
+    - 8.4
   - OpenSuSe
-    - Leap
+    - Leap 15.2
+    - Leap 15.3
 - Mac OS X
-  - 10.13 - High Sierra (In Progress)
-  - 10.14 - Mojave (In Progress)
-  - 10.15 - Catalina (In Progress)
-- Windows 10 (In Progress)
+  - 10.13 - High Sierra (builds, but not yet fully supported; no CI)
+  - 10.14 - Mojave (should build, but not yet fully supported; no CI)
+  - 10.15 - Catalina (builds, has CI, but not yet fully supported)
+- Windows 10
 
 Platforms not above listed here will be supported on a best-effort basis. Please see [#40](https://github.com/vegastrike/Vega-Strike-Engine-Source/issues/40) for more info.
 
