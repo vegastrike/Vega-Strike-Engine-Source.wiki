@@ -29,8 +29,6 @@ For example, Ubuntu 16.04 LTS provides the GCC 5.3 compiler therefore our code m
 
 ## Supported Platforms
 
-Per [#558](https://github.com/vegastrike/Vega-Strike-Engine-Source/issues/558#issuecomment-927349261) platforms are supported for their Standard Support Cycle, meaning no special contracts are required for the average user to be able to continue to get updates, as published by each of the Platform Vendors.
-
 Vega Strike currently supports the following platforms:
 
 - Linux Distributions:
@@ -80,11 +78,15 @@ If there is no longer someone in the community willing to help provide support t
 
 ### Linux Distribution Support Policy
 
-Linux distributions will be supported according to their normal release cycle. Once a Linux Distribution has declared a given version to be End-of-Life (EOL) according to their own policies then Vega Strike will also drop official support for it.
+Linux distributions will be supported according to their normal release cycle and per [#558](https://github.com/vegastrike/Vega-Strike-Engine-Source/issues/558#issuecomment-927349261) their defined Standard Support Cycle. Once a Linux Distribution has declared a given version to be End-of-Life (EOL) according to their own policies then Vega Strike will also drop official support for it.
 
 Please see the Release Life Cycle Policies of the Linux Distributions for more information:
-- Ubuntu - https://wiki.ubuntu.com/Releases
-- Fedora - https://fedoraproject.org/wiki/End_of_life
+- [Debian](https://wiki.debian.org/DebianReleases)
+- [Fedora End of Life](https://fedoraproject.org/wiki/End_of_life) and [Fedora Release Life Cycle](https://fedoraproject.org/wiki/Fedora_Release_Life_Cycle)
+- [Linux Mint](https://linuxmint.com/download_all.php)
+- [OpenSuSe](https://en.opensuse.org/Lifetime)
+- [Red Hat](https://access.redhat.com/product-life-cycles)
+- [Ubuntu](https://wiki.ubuntu.com/Releases)
 
 ### Mac OS X
 
@@ -96,4 +98,4 @@ For more information please see the [HomeBrew Mac OS X Support Policy](https://d
 
 Microsoft Windows will be supported according to the normal support cycle for every day users of Windows. Once a version of Windows reaches the end of Mainstream support then Vega Strike will also drop support for it.
 
-For more information please see [Microsoft's Windows Life Cycle Support Policy](https://support.microsoft.com/en-us/help/13853/windows-lifecycle-fact-sheet).
+For more information please see [Microsoft's Windows Life Cycle Support Policy](https://docs.microsoft.com/en-us/lifecycle/faq/windows).
