@@ -29,34 +29,38 @@ For example, Ubuntu 16.04 LTS provides the GCC 5.3 compiler therefore our code m
 
 ## Supported Platforms
 
+Per [#558](https://github.com/vegastrike/Vega-Strike-Engine-Source/issues/558#issuecomment-927349261) platforms are supported for their Standard Support Cycle, meaning no special contracts are required for the average user to be able to continue to get updates, as published by each of the Platform Vendors.
+
 Vega Strike currently supports the following platforms:
 
 - Linux Distributions:
-  - Debian
+  - [Debian](https://wiki.debian.org/DebianReleases)
     - Debian 10 ("buster")
     - Debian 11 ("bullseye")
-  - Ubuntu
+  - [Ubuntu](https://wiki.ubuntu.com/Releases)
     - Ubuntu 18.04 LTS ("Bionic")
     - Ubuntu 20.04 LTS ("Focal")
     - Ubuntu 20.10 ("Groovy")
     - Ubuntu 21.04 ("Hirsute")
-  - Linux Mint 20
-  - Fedora
+  - [Linux Mint](https://linuxmint.com/download_all.php)
+    - Linux Mint 20
+  - [Fedora](https://fedoraproject.org/wiki/Fedora_Release_Life_Cycle)
     - 32
     - 33
     - 34
-  - RedHat
+  - [Red Hat](https://access.redhat.com/product-life-cycles)
     - RHEL 8
   - RockyLinux
     - 8.4
-  - OpenSuSe
+  - [OpenSuSe](https://en.opensuse.org/Lifetime)
     - Leap 15.2
     - Leap 15.3
-- Mac OS X
-  - 10.13 - High Sierra (builds, but not yet fully supported; no CI)
-  - 10.14 - Mojave (should build, but not yet fully supported; no CI)
-  - 10.15 - Catalina (builds, has CI, but not yet fully supported)
-- Windows 10
+- MacOS
+  - OS X 10.13 - High Sierra (builds, but not yet fully supported; no CI)
+  - OS X 10.14 - Mojave (should build, but not yet fully supported; no CI)
+  - OS X 10.15 - Catalina (builds, has CI, but not yet fully supported)
+- [Microsoft Windows](https://docs.microsoft.com/en-us/lifecycle/faq/windows)
+  - Windows 10
 
 Platforms not above listed here will be supported on a best-effort basis. Please see [#40](https://github.com/vegastrike/Vega-Strike-Engine-Source/issues/40) for more info.
 
