@@ -1,0 +1,5 @@
+# The Way to Sol
+
+Starting from Crucible/Cephid 17 follow Crucible/Stirling > Crucible/Agea > Crucible/War > Magellan/Steakley > Magellan/Theta Ant > Magellan/Tcsc 1613 > Sol/Hhrass > Sol/Ktrk pah > Sol/Prithivi mata > Sol/Rudras > Sol/Cairo > Sol/Ogawa > Sol/Alpha Canis Majoris > Sol/Sol
+
+Alternative route (OR shows still another alternative): 1. Crucible: Cephid_17 2. Crucible: 17-or OR Crucible: Oldziey 3. Redemption: Quetal OR Beckett: Goddard 4. Solace: Netheemaah OR Beckett: Marie 5. Solace: Mami OR Sol: Saterne 6. Torkelsen: Tartarus OR Sol: Aeolus 7. Torkelsen: Euterpe OR Torkelsen: Euterpe 8. Vega: Laocoon 9. Sol: Lerna 10. Sol: LP_36-181 11. Sol: Lycus 12. Sol: Laius 13. Sol: Minotaur 14. Sol: Theta_Ursa_Majoris 15. Sol: Surya 16. Sol: Agni 17. Sol: Ogawa 18. Sol: Telamon OR Sol: Alpha_Canis_Majoris 19. Sol: Sol Sol: Sol
