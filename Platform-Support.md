@@ -36,19 +36,20 @@ Vega Strike currently supports the following platforms:
     - Debian 10 ("buster") / CMake 3.13
     - Debian 11 ("bullseye") / CMake 3.18
   - [Ubuntu](https://wiki.ubuntu.com/Releases)
-    - Ubuntu 18.04 LTS ("Bionic") / pip-installed CMake
+    - Ubuntu 18.04 LTS ("Bionic") / pip-installed CMake 3.22
     - Ubuntu 20.04 LTS ("Focal") / CMake 3.16
     - Ubuntu 21.04 ("Hirsute") / CMake 3.18
     - Ubuntu 21.10 ("Impish") / CMake 3.18
   - [Linux Mint](https://linuxmint.com/download_all.php)
     - Linux Mint 20 / CMake 3.16
   - [Fedora](https://fedoraproject.org/wiki/Fedora_Release_Life_Cycle)
+    - 33 / CMake ??
     - 34 / CMake 3.19 or 3.20
     - 35 / CMake 3.21 or 3.22
   - [Red Hat](https://access.redhat.com/product-life-cycles)
     - RHEL 8 / CMake 3.17?
   - RockyLinux
-    - 8.x / CMake 3.20
+    - 8.5 / CMake 3.20
   - [OpenSuSe](https://en.opensuse.org/Lifetime)
     - Leap 15.3 / CMake 3.17
 - MacOS
