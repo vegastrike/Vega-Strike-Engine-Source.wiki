@@ -43,7 +43,7 @@ Vega Strike currently supports the following platforms:
   - [Linux Mint](https://linuxmint.com/download_all.php)
     - Linux Mint 20 / CMake 3.16
   - [Fedora](https://fedoraproject.org/wiki/Fedora_Release_Life_Cycle)
-    - 33 / CMake ??
+    - 33 / CMake 3.18?
     - 34 / CMake 3.19 or 3.20
     - 35 / CMake 3.21 or 3.22
   - [Red Hat](https://access.redhat.com/product-life-cycles)
