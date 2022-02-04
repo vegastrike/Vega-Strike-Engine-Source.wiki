@@ -1,4 +1,4 @@
-Vega Strike is a community developed game engine. Support is limited to what the community comes together to support. If a platform of interest is not supported and you are able to help bring support for it then please join us in this endeavor.
+Vega Strike is a community developed game engine. Support is limited to what the community comes together to support. If a platform of interest is not currently supported and you are able to help bring support for it then please join us in this endeavor.
 
 ## Requirements for Support
 
@@ -33,24 +33,24 @@ Vega Strike currently supports the following platforms:
 
 - Linux Distributions:
   - [Debian](https://wiki.debian.org/DebianReleases)
-    - Debian 10 ("buster")
-    - Debian 11 ("bullseye")
+    - Debian 10 ("buster") / CMake 3.13
+    - Debian 11 ("bullseye") / CMake 3.18
   - [Ubuntu](https://wiki.ubuntu.com/Releases)
-    - Ubuntu 18.04 LTS ("Bionic")
-    - Ubuntu 20.04 LTS ("Focal")
-    - Ubuntu 21.04 ("Hirsute")
+    - Ubuntu 18.04 LTS ("Bionic") / pip-installed CMake
+    - Ubuntu 20.04 LTS ("Focal") / CMake 3.16
+    - Ubuntu 21.04 ("Hirsute") / CMake 3.18
+    - Ubuntu 21.10 ("Impish") / CMake 3.18
   - [Linux Mint](https://linuxmint.com/download_all.php)
-    - Linux Mint 20
+    - Linux Mint 20 / CMake 3.16
   - [Fedora](https://fedoraproject.org/wiki/Fedora_Release_Life_Cycle)
-    - 33
-    - 34
+    - 34 / CMake 3.19 or 3.20
+    - 35 / CMake 3.21 or 3.22
   - [Red Hat](https://access.redhat.com/product-life-cycles)
-    - RHEL 8
+    - RHEL 8 / CMake 3.17?
   - RockyLinux
-    - 8.4
+    - 8.x / CMake 3.20
   - [OpenSuSe](https://en.opensuse.org/Lifetime)
-    - Leap 15.2
-    - Leap 15.3
+    - Leap 15.3 / CMake 3.17
 - MacOS
   - OS X 10.13 - High Sierra (builds, but not yet fully supported; no CI)
   - OS X 10.14 - Mojave (should build, but not yet fully supported; no CI)
