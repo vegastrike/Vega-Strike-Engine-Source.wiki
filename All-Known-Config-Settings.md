@@ -17,4 +17,4 @@
 | physics  |            | no_damage_to_docked_ships     | no_dock_damage                | boolean   | true          |
 | physics  |            | difficulty_based_enemy_damage | apply_difficulty_enemy_damage | boolean   | true          |
 | physics  |            | eject_cargo_percent           | cargo_eject_percent           | float     | 1.0F          |
-| physics  |            | max_dumped_cargo              | max_dump_cargo                | uint32    | 15            |
+| physics  |            | max_dumped_cargo              | max_dump_cargo                | uint32_t  | 15            |
