@@ -1,5 +1,52 @@
 | Section  | Subsection | Setting Name                          | Data Type | Default Value                                      |
 |:-------- |:---------- |:------------------------------------- |:--------- | -------------------------------------------------- |
+| AI       |            | HullPercentForComm                    | float     | 0.75F                                              |
+| AI       |            | ShieldDamageAnger                     | int32_t   | 1                                                  |
+| AI       |            | HullDamageAnger                       | int32_t   | 10                                                 |
+| AI       |            | assist_friend_in_need                 | bool      | true                                               |
+| general  |            | debug_config                          | bool      | true                                               |
+| general  |            | write_savegame_on_exit                | bool      | true                                               |
+| general  |            | times_to_show_help_screen             | int32_t   | 3                                                  |
+| general  |            | remember_savegame                     | bool      | true                                               |
+| general  |            | new_game_save_name                    | string    | `"New_Game"`                                       |
+| general  |            | quick_savegame_summaries_buffer       | size_t    | 16384U                                             |
+| general  |            | empty_mission                         | string    | `"internal.mission"`                               |
+| general  |            | custompython                          | string    | `"import custom;custom.processMessage"`            |
+| general  |            | quick_savegame_summaries              | bool      | true                                               |
+| general  |            | garbagecollectfrequency               | int32_t   | 20                                                 |
+| general  |            | numoldsystems                         | int32_t   | 6                                                  |
+| general  |            | deleteoldsystems                      | bool      | true                                               |
+| general  |            | verbose_output                        | uint8_t   | 0U                                                 |
+| general  |            | while_loading_starsystem              | bool      | false                                              |
+| general  |            | default_mission                       | string    | `"test/test1.mission"`                             |
+| general  |            | galaxy                                | string    | `"milky_way.xml"`                                  |
+| general  |            | command_interpretor                   | bool      | false                                              |
+| general  |            | load_last_savegame                    | bool      | false                                              |
+| general  |            | intro1                                | Rich Text | `"Welcome to Vega Strike! Use ...."`               |
+| general  |            | intro2                                | Rich Text | `"The #8080FFt#000000 key targets objects;...`     |
+| general  |            | intro3                                | Rich Text | `"go to another star system, buy a jump ..."`      |
+| general  |            | intro4                                | Rich Text | `"wireframe jump-point and press ..."`             |
+| general  |            | intro5                                | Rich Text | `"When you get close a green box will appear...."` |
+| general  |            | debug_fs                              | uint8_t   | 0U                                                 |
+| general  |            | simulation_atom                       | float     | 0.1F                                               |
+| general  |            | audio_atom                            | float     | 0.05555555556F                                     |
+| general  |            | trade_interface_tracks_prices_toprank | size_t    | 10U                                                |
+| general  |            | trade_interface_tracks_prices         | bool      | true                                               |
+| general  |            | persistent_mission_across_ship_switch | bool      | true                                               |
+| general  |            | PercentageSpeedChangeToFaultSearch    | float     | 0.5F                                               |
+| general  |            | pitch                                 | float     | 0.0F                                               |
+| general  |            | yaw                                   | float     | 0.0F                                               |
+| general  |            | roll                                  | float     | 0.0F                                               |
+| general  |            | fuel_docking_fee                      | Currency  | 0.00                                               |
+| general  |            | docking_fee                           | Currency  | 0.00                                               |
+| general  |            | remove_downgrades_less_than_percent   | float     | 0.9F                                               |
+| general  |            | remove_impossible_downgrades          | bool      | true                                               |
+| general  |            | dockingtime                           | float     | 20.0F                                              |
+| general  |            | jump_key_delay                        | float     | 0.125F                                             |
+| general  |            | force_anonymous_mission_names         | bool      | true                                               |
+| general  |            | wheel_increment_lines                 | int32_t   | 3                                                  |
+| graphics |            | draw_heading_marker                   | bool      | false                                              |
+| graphics | (hud)      | draw_rendered_crosshairs              | bool      | true                                               |
 | graphics | hud        | min_lock_box_size                     | float     | 0.001F                                             |
 | graphics | hud        | MaxMissileBracketSize                 | float     | 2.05F                                              |
 | graphics | hud        | MinMissileBracketSize                 | float     | 1.05F                                              |
@@ -9,19 +56,6 @@
 | graphics | hud        | LockConfirmLineLength                 | float     | 1.5F                                               |
 | graphics | hud        | DiamondSize                           | float     | 2.05F                                              |
 | graphics | hud        | DiamondRotationSpeed                  | float     | 1.0F                                               |
-| AI       |            | HullPercentForComm                    | float     | 0.75F                                              |
-| AI       |            | ShieldDamageAnger                     | int32_t   | 1                                                  |
-| AI       |            | HullDamageAnger                       | int32_t   | 10                                                 |
-| AI       |            | assist_friend_in_need                 | bool      | true                                               |
-| physics  |            | nebula_shield_recharge                | float     | 0.5F                                               |
-| physics  |            | no_damage_to_docked_ships             | bool      | true                                               |
-| physics  |            | difficulty_based_enemy_damage         | bool      | true                                               |
-| physics  |            | eject_cargo_percent                   | float     | 1.0F                                               |
-| physics  |            | max_dumped_cargo                      | uint32_t  | 15U                                                |
-| physics  |            | autoeject_percent                     | float     | 0.5F                                               |
-| physics  |            | player_autoeject                      | bool      | true                                               |
-| physics  |            | system_damage_on_armor                | bool      | false                                              |
-| physics  |            | indiscriminate_system_destruction     | float     | 0.25F                                              |
 | graphics | hud        | switchToTargetModeOnKey               | bool      | true                                               |
 | graphics | hud        | projectile_means_missile              | bool      | false                                              |
 | graphics | hud        | AsteroidsNearMessage                  | Rich Text | `"#ff0000Asteroids Near#000000"`                   |
@@ -44,13 +78,11 @@
 | graphics | hud        | radarRange                            | float     |                                                    |
 | graphics | hud        | display_warp_energy_if_no_jump_drive  | bool      | true                                               |
 | graphics | hud        | display_relative_velocity             | bool      | true                                               |
-| graphics |            | draw_heading_marker                   | bool      | false                                              |
 | graphics | hud        | draw_star_direction                   | bool      | true                                               |
 | graphics | hud        | DrawTargettingBoxes                   | bool      | true                                               |
 | graphics | hud        | DrawTargettingBoxesInside             | bool      | true                                               |
 | graphics | hud        | crosshairs_on_chasecam                | bool      | false                                              |
 | graphics | hud        | crosshairs_on_padlock                 | bool      | false                                              |
-| graphics | (hud)      | draw_rendered_crosshairs              | bool      | true                                               |
 | graphics | hud        | debug_position                        | bool      | false                                              |
 | graphics | hud        | draw_arrow_to_target                  | bool      | true                                               |
 | graphics | hud        | draw_arrow_on_pancam                  | bool      | false                                              |
@@ -110,44 +142,12 @@
 | graphics | hud        | draw_gravitational_objects            | bool      | true                                               |
 | graphics | hud        | draw_blips_on_both_radar              | bool      | false                                              |
 | graphics | hud        | show_negative_blips_as_positive       | bool      | true                                               |
-| general  |            | debug_config                          | bool      | true                                               |
-| general  |            | write_savegame_on_exit                | bool      | true                                               |
-| general  |            | times_to_show_help_screen             | int32_t   | 3                                                  |
-| general  |            | remember_savegame                     | bool      | true                                               |
-| general  |            | new_game_save_name                    | string    | `"New_Game"`                                       |
-| general  |            | quick_savegame_summaries_buffer       | size_t    | 16384U                                             |
-| general  |            | empty_mission                         | string    | `"internal.mission"`                               |
-| general  |            | custompython                          | string    | `"import custom;custom.processMessage"`            |
-| general  |            | quick_savegame_summaries              | bool      | true                                               |
-| general  |            | garbagecollectfrequency               | int32_t   | 20                                                 |
-| general  |            | numoldsystems                         | int32_t   | 6                                                  |
-| general  |            | deleteoldsystems                      | bool      | true                                               |
-| general  |            | verbose_output                        | uint8_t   | 0U                                                 |
-| general  |            | while_loading_starsystem              | bool      | false                                              |
-| general  |            | default_mission                       | string    | `"test/test1.mission"`                             |
-| general  |            | galaxy                                | string    | `"milky_way.xml"`                                  |
-| general  |            | command_interpretor                   | bool      | false                                              |
-| general  |            | load_last_savegame                    | bool      | false                                              |
-| general  |            | intro1                                | Rich Text | `"Welcome to Vega Strike! Use ...."`               |
-| general  |            | intro2                                | Rich Text | `"The #8080FFt#000000 key targets objects;...`     |
-| general  |            | intro3                                | Rich Text | `"go to another star system, buy a jump ..."`      |
-| general  |            | intro4                                | Rich Text | `"wireframe jump-point and press ..."`             |
-| general  |            | intro5                                | Rich Text | `"When you get close a green box will appear...."` |
-| general  |            | debug_fs                              | uint8_t   | 0U                                                 |
-| general  |            | simulation_atom                       | float     | 0.1F                                               |
-| general  |            | audio_atom                            | float     | 0.05555555556F                                     |
-| general  |            | trade_interface_tracks_prices_toprank | size_t    | 10U                                                |
-| general  |            | trade_interface_tracks_prices         | bool      | true                                               |
-| general  |            | persistent_mission_across_ship_switch | bool      | true                                               |
-| general  |            | PercentageSpeedChangeToFaultSearch    | float     | 0.5F                                               |
-| general  |            | pitch                                 | float     | 0.0F                                               |
-| general  |            | yaw                                   | float     | 0.0F                                               |
-| general  |            | roll                                  | float     | 0.0F                                               |
-| general  |            | fuel_docking_fee                      | Currency  | 0.00                                               |
-| general  |            | docking_fee                           | Currency  | 0.00                                               |
-| general  |            | remove_downgrades_less_than_percent   | float     | 0.9F                                               |
-| general  |            | remove_impossible_downgrades          | bool      | true                                               |
-| general  |            | dockingtime                           | float     | 20.0F                                              |
-| general  |            | jump_key_delay                        | float     | 0.125F                                             |
-| general  |            | force_anonymous_mission_names         | bool      | true                                               |
-| general  |            | wheel_increment_lines                 | int32_t   | 3                                                  | 
+| physics  |            | nebula_shield_recharge                | float     | 0.5F                                               |
+| physics  |            | no_damage_to_docked_ships             | bool      | true                                               |
+| physics  |            | difficulty_based_enemy_damage         | bool      | true                                               |
+| physics  |            | eject_cargo_percent                   | float     | 1.0F                                               |
+| physics  |            | max_dumped_cargo                      | uint32_t  | 15U                                                |
+| physics  |            | autoeject_percent                     | float     | 0.5F                                               |
+| physics  |            | player_autoeject                      | bool      | true                                               |
+| physics  |            | system_damage_on_armor                | bool      | false                                              |
+| physics  |            | indiscriminate_system_destruction     | float     | 0.25F                                              |
