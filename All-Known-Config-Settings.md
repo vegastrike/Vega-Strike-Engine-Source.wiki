@@ -155,7 +155,6 @@
 | graphics     | hud        | damage_report_heading                      | Rich Text | `"#00ff00DAMAGE REPORT\n\n"`                       |
 | graphics     | hud        | debug_position                             | bool      | false                                              |
 | graphics     | hud        | DiamondLineThickness                       | float     | 1.0F                                               |
-| graphics     | hud        | DiamondLineThickness                       | float     | 1.0F                                               |
 | graphics     | hud        | DiamondRotationSpeed                       | float     | 1.0F                                               |
 | graphics     | hud        | DiamondSize                                | float     | 2.05F                                              |
 | graphics     | hud        | display_relative_velocity                  | bool      | true                                               |
