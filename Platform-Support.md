@@ -23,7 +23,7 @@ Vega Strike currently supports the following compiler environments:
   - Version: TBD
 - Microsoft Visual C/C++:
   - MSVC 16 2019, targeting x86_64
-  - MSVC 17 2022, targeting x86_64
+  - MSVC 17 2022, targeting x86_64 (add?)
 
 Compiler version requirements will generally be decided according to the oldest platform supported and the compilers available on it.
 For example, Ubuntu 16.04 LTS provides the GCC 5.3 compiler therefore our code must be compatible with GCC 5.3 even if newer compilers have nifty features we might like.  
@@ -34,11 +34,11 @@ Vega Strike currently supports the following platforms:
 
 - Linux Distributions:
   - [Debian](https://wiki.debian.org/DebianReleases)
-    - Debian 10 ("buster") / CMake 3.13
-    - Debian 11 ("bullseye") / CMake 3.18
+    - Debian 10 ("buster") / CMake 3.13 (CMake 3.18 available from buster-backports)
+    - Debian 11 ("bullseye") / CMake 3.18 (CMake 3.25 available from bullseye-backports)
     - Debian 12 ("bookworm") (add?) / CMake 3.25
   - [Ubuntu](https://wiki.ubuntu.com/Releases)
-    - Ubuntu 18.04 LTS ("Bionic") / pip-installed CMake 3.22
+    - Ubuntu 18.04 LTS ("Bionic") / pip-installed CMake (3.25?)
     - Ubuntu 20.04 LTS ("Focal") / CMake 3.16
     - Ubuntu 21.04 ("Hirsute") (drop?) / CMake 3.18
     - Ubuntu 21.10 ("Impish") (drop)? / CMake 3.18
