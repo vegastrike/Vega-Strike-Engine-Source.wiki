@@ -13,17 +13,14 @@ There are several requirements a platform must meet in order for Vega Strike to 
 Vega Strike currently supports the following compiler environments:
 
 - GCC
-  - GCC 9.3 (coming)
-  - GCC 9.2
-  - GCC 7.4
-  - GCC 5.3
+  - (Various versions)
 - Clang
-  - Version: TBD
+  - Versions: TBD
 - XCode (Clang on Mac OS X)
   - Version: TBD
 - Microsoft Visual C/C++:
   - MSVC 16 2019, targeting x86_64
-  - MSVC 17 2022, targeting x86_64 (add?)
+  - MSVC 17 2022, targeting x86_64
 
 Compiler version requirements will generally be decided according to the oldest platform supported and the compilers available on it.
 For example, Ubuntu 16.04 LTS provides the GCC 5.3 compiler therefore our code must be compatible with GCC 5.3 even if newer compilers have nifty features we might like.  
@@ -36,30 +33,25 @@ Vega Strike currently supports the following platforms:
   - [Debian](https://wiki.debian.org/DebianReleases)
     - Debian 10 ("buster") / CMake 3.13 (CMake 3.18 available from buster-backports)
     - Debian 11 ("bullseye") / CMake 3.18 (CMake 3.25 available from bullseye-backports)
-    - Debian 12 ("bookworm") (add?) / CMake 3.25
+    - Debian 12 ("bookworm") (WIP) / CMake 3.25
   - [Ubuntu](https://wiki.ubuntu.com/Releases)
     - Ubuntu 18.04 LTS ("Bionic") / pip-installed CMake (3.25?)
     - Ubuntu 20.04 LTS ("Focal") / CMake 3.16
-    - Ubuntu 21.04 ("Hirsute") (drop?) / CMake 3.18
-    - Ubuntu 21.10 ("Impish") (drop)? / CMake 3.18
     - Ubuntu 22.04 ("Jammy") / CMake 3.22
   - [Linux Mint](https://linuxmint.com/download_all.php)
     - Linux Mint 20 / CMake 3.16
     - Linux Mint 21 (add?) / CMake 3.22
   - [Fedora](https://fedoraproject.org/wiki/Fedora_Release_Life_Cycle)
-    - 33 (drop?) / CMake 3.18?
-    - 34 (drop?) / CMake 3.19 or 3.20
-    - 35 (drop?) / CMake 3.21 or 3.22
     - 36 / CMake 3.22
-    - 37 (add?) / CMake 3.24
+    - 37 (WIP) / CMake 3.24
   - [Red Hat](https://access.redhat.com/product-life-cycles)
-    - RHEL 8.5? / CMake 3.20?
-    - RHEL 8.6? / CMake which version?
-    - RHEL 9.0 (add?) / CMake which version?
+    - RHEL 8.5 (WIP) / CMake 3.20?
+    - RHEL 8.6 (WIP) / CMake which version?
+    - RHEL 9.0 (WIP) / CMake which version?
   - RockyLinux
-    - 8.5 / CMake 3.20
-    - 8.6 / CMake which version?
-    - 9.0 / CMake which version?
+    - 8.5 (WIP) / CMake 3.20
+    - 8.6 (WIP) / CMake which version?
+    - 9.0 (WIP) / CMake which version?
   - [OpenSuSe](https://en.opensuse.org/Lifetime)
     - Leap 15.2 / CMake which version?
     - Leap 15.3 / CMake 3.17
@@ -70,7 +62,7 @@ Vega Strike currently supports the following platforms:
   - OS X 10.15 - Catalina (builds, has CI, but not yet fully supported)
 - [Microsoft Windows](https://docs.microsoft.com/en-us/lifecycle/faq/windows)
   - Windows 10
-  - Windows 11 (add?)
+  - Windows 11
 
 Platforms not above listed here will be supported on a best-effort basis. Please see [#40](https://github.com/vegastrike/Vega-Strike-Engine-Source/issues/40) for more info.
 
