@@ -48,7 +48,7 @@ Vega Strike currently supports the following platforms:
     - RHEL 8.5 (WIP) / CMake 3.20?
     - RHEL 8.6 (WIP) / CMake which version?
     - RHEL 9.0 (WIP) / CMake which version?
-  - RockyLinux
+  - [RockyLinux](https://wiki.rockylinux.org/rocky/version/)
     - 8.5 (WIP) / CMake 3.20
     - 8.6 (WIP) / CMake which version?
     - 9.0 (WIP) / CMake which version?
