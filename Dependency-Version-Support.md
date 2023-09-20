@@ -2,29 +2,29 @@ Vega Strike has a number of directly 3rd party library dependencies. Our general
 
 The left most column should be the platform. Each additional column is a dependency. The cross of the two is the version for dependency that we need to use for that platform:
 
-| OS/Version |  | Boost | OpenGL: Mesa | OpenGL: VND0 | Python | OpenAL | SDL1 | SDL2 | Vorbis | JPEG | PNG | Zlib | FFMPEG | OGRE Mesh | Util lib | Posix Threads |   
-+---------------+------------- 
-| Debian/10     |        | 
-| Debian/11     |
-| Debian/12     |
-| Ubuntu/18.04  |
-| Ubuntu/20.04  |
-| Ubuntu/22.04  |
-| Mint/20       |
-| Mint/21       |
-| Fedora/36     |
-| Fedora/37     |
-| RHEL/8.5      |
-| RHEL/8.6      |
-| RHEL/9.0      |
-| Rocky/8.5     |
-| Rocky/8.6     |
-| Rocky/9.0     |
-| OpenSuSE/15.2 |
-| OpenSuSE/15.3 |
-| OpenSuSE/15.4 |
-| Mac OS/10.13  |
-| Mac OS/10.14  |
-| Mac OS/10.15  |
-| Windows/10    |
-| Windows/11    |
+| OS            | Version | Python | Boost | OpenGL: Mesa | OpenGL: VND0 | OpenAL | SDL1 | SDL2 | Vorbis | JPEG | PNG | Zlib | FFMPEG | OGRE Mesh | Util lib | Posix Threads |   
+| ---           | ---     | ---    | ---   | ---          | ---          | ---    | -- - | ---  | --- | --- | --- | --- | --- | --- | --- | 
+| Debian/10     |   10    |    3   |       |              |              |        |     |     |     |     |     |     |     |     |     |
+| Debian/11     |   11    |    3   |       |              |              |        |     |     |     |     |     |     |     |     |     |
+| Debian/12     |   12    |    3   |       |              |              |        |     |     |     |     |     |     |     |     |     |
+| Ubuntu/18.04  |  18.04  |    3   |       |              |              |        |     |     |     |     |     |     |     |     |     |
+| Ubuntu/20.04  |  20.04  |    3   |       |              |              |        |     |     |     |     |     |     |     |     |     |
+| Ubuntu/22.04  |  22.04  |    3   |       |              |              |        |     |     |     |     |     |     |     |     |     |
+| Mint/20       |   20    |    3   |       |              |              |        |     |     |     |     |     |     |     |     |     |
+| Mint/21       |   21    |    3   |       |              |              |        |     |     |     |     |     |     |     |     |     |
+| Fedora/36     |   36    |    3   |       |              |              |        |     |     |     |     |     |     |     |     |     |
+| Fedora/37     |   37    |    3   |       |              |              |        |     |     |     |     |     |     |     |     |     |
+| RHEL/8.5      |   8.5   |    3   |       |              |              |        |     |     |     |     |     |     |     |     |     |
+| RHEL/8.6      |   8.6   |    3   |       |              |              |        |     |     |     |     |     |     |     |     |     |
+| RHEL/9.0      |   9.0   |    3   |       |              |              |        |     |     |     |     |     |     |     |     |     |
+| Rocky/8.5     |   8.5   |    3   |       |              |              |        |     |     |     |     |     |     |     |     |     |
+| Rocky/8.6     |   8.6   |    3   |       |              |      |     |     |     |     |     |     |     |     |     |     |
+| Rocky/9.0     |   9.0   |    3   |       |              |      |     |     |     |     |     |     |     |     |     |     |
+| OpenSuSE/15.2 |   15.2  |    3   |       |              |      |     |     |     |     |     |     |     |     |     |     |
+| OpenSuSE/15.3 |   15.3  |    3   |       |              |      |     |     |     |     |     |     |     |     |     |     |
+| OpenSuSE/15.4 |   15.4  |    3   |       |              |      |     |     |     |     |     |     |     |     |     |     |
+| Mac OS/10.13  |   10.13 |    3   |       |              |      |     |     |     |     |     |     |     |     |     |     |
+| Mac OS/10.14  |   10.14 |    3   |       |              |      |     |     |     |     |     |     |     |     |     |     |
+| Mac OS/10.15  |   10.15 |    3   |       |              |      |     |     |     |     |     |     |     |     |     |     |
+| Windows/10    |   10    |    3   |       |              |      |     |     |     |     |     |     |     |     |     |     |
+| Windows/11    |   11    |    3   |       |              |      |     |     |     |     |     |     |     |     |     |     | 
