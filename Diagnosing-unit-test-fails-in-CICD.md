@@ -1,0 +1,22 @@
+## General
+Vega Strike has facilities to build docker containers for our build system in the repo build-system-docker-images. This allows us to download a docker image, load the relevant branch on it, build and run unit tests in a fairly automated way. As a result, we can make minor modifications to the code and see the effect without running the whole CICD process, which is quite lengthy.
+
+## Steps
+### Clone Repo
+As it says. Clone https://github.com/vegastrike/build-system-docker-images.
+
+### Download yq
+The repo relies on yq, a command line parser of json, xml and yaml. On a recent system, I ran _sudo snap install yq_ successfully.
+
+### Download the image
+Go to _/build-system-docker-images/tools_.
+Run _./vs-image.sh show-images_. It should show no available images on the system.
+Run _./vs-image.sh show-ci-images_. It should show available images for download.
+Run _./vs-image.sh --image-base <ci-image> build-base_ to download it.
+Run _./vs-image.sh show-images_ again. It should show the downloaded image on the system.
+
+### Build the image
+Run _./vs-image.sh --git-branch <failing branch> --image-base <base image> build_.
+
+Note: the base image name here is the one from _show-images_ can be subtly different from the _show-ci-images_ name. For me, it was _ubuntu:noble_ and _ubuntu_noble_.
+
