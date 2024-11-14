@@ -23,5 +23,17 @@ Note: the base image name here is the one from _show-images_ can be subtly diffe
 ### Run the CICD
 Run _./vs-image.sh  --image-base ubuntu_noble run_.
 
+### Modify the offending file
+_docker cp <docker name e.g. jolly_joe>:/home/vegastrike/Vega-Strike-Engine-Source/engine/src/dummy.cpp dummy.cpp_
+
+Edit the file.
+
+_docker cp <docker name e.g. dummy.cpp jolly_joe>:/home/vegastrike/Vega-Strike-Engine-Source/engine/src/dummy.cpp_
+
+### Rebuild
+In the _engine_ folder, run _/usr/bin/cmake ._
+Build the project by running _/usr/bin/cmake --build ._
+Run the test _/usr/bin/ctest -C Debug -T test --output-on-failure -R ^<File>\.<Test>$_
+
 ## Issues
 There should be an option to mount the docker drive, so people can open files using an IDE.
