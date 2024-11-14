@@ -20,3 +20,8 @@ Run _./vs-image.sh --git-branch <failing branch> --image-base <base image> build
 
 Note: the base image name here is the one from _show-images_ can be subtly different from the _show-ci-images_ name. For me, it was _ubuntu:noble_ and _ubuntu_noble_.
 
+### Run the CICD
+Run _./vs-image.sh  --image-base ubuntu_noble run_.
+
+## Issues
+There should be an option to mount the docker drive, so people can open files using an IDE.
