@@ -32,8 +32,10 @@ _docker cp <docker name e.g. dummy.cpp jolly_joe>:/home/vegastrike/Vega-Strike-E
 
 ### Rebuild
 In the _engine_ folder, run _/usr/bin/cmake ._
+
 Build the project by running _/usr/bin/cmake --build ._
-Run the test _/usr/bin/ctest -C Debug -T test --output-on-failure -R ^<File>\.<Test>$_
+
+Run the test _/usr/bin/ctest -C Debug -T test --output-on-failure -R ^\<File\>\.\<Test\>$_
 
 ## Issues
 There should be an option to mount the docker drive, so people can open files using an IDE.
