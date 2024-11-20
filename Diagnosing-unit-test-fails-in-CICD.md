@@ -10,13 +10,13 @@ The repo relies on yq, a command line parser of json, xml and yaml. On a recent 
 
 ### Download the image
 Go to _/build-system-docker-images/tools_.
-Run _./vs-image.sh show-images_. It should show no available images on the system.
-Run _./vs-image.sh show-ci-images_. It should show available images for download.
-Run _./vs-image.sh --image-base <ci-image> build-base_ to download it.
+Run _./vs-image.sh show-images_. It should show no available images on the system.<br/>
+Run _./vs-image.sh show-ci-images_. It should show available images for download.<br/>
+Run _./vs-image.sh --image-base <ci-image> build-base_ to download it.<br/>
 Run _./vs-image.sh show-images_ again. It should show the downloaded image on the system.
 
 ### Build the image
-Run _./vs-image.sh --git-branch <failing branch> --image-base <base image> build_.
+Run _./vs-image.sh --git-branch \<failing branch> --image-base \<base image> build_.
 
 Note: the base image name here is the one from _show-images_ can be subtly different from the _show-ci-images_ name. For me, it was _ubuntu:noble_ and _ubuntu_noble_.
 
