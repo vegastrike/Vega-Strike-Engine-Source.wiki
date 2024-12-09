@@ -9,9 +9,9 @@ As it says. Clone https://github.com/vegastrike/build-system-docker-images.
 The repo relies on yq, a command line parser of json, xml and yaml. On a recent system, I ran _sudo snap install yq_ successfully.
 When I switched to mint, snap was no longer available. Getting the latest from github is pretty simple.
 
-`wget https://github.com/mikefarah/yq/releases/latest/download/yq_linux_amd64`
-`sudo mv yq_linux_amd64 /usr/bin/yq`
-`sudo chmod +x /usr/bin/yq`
+`wget https://github.com/mikefarah/yq/releases/latest/download/yq_linux_amd64`<br/>
+`sudo mv yq_linux_amd64 /usr/bin/yq`<br/>
+`sudo chmod +x /usr/bin/yq`<br/>
 
 ### Download the image
 Go to _/build-system-docker-images/tools_.
