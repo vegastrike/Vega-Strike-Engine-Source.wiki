@@ -17,7 +17,7 @@ When I switched to mint, snap was no longer available. Getting the latest from g
 Go to _/build-system-docker-images/tools_.
 Run _./vs-image.sh show-images_. It should show no available images on the system.<br/>
 Run _./vs-image.sh show-ci-images_. It should show available images for download.<br/>
-Run _./vs-image.sh --image-base <ci-image> build-base_ to download it.<br/>
+Run _./vs-image.sh --image-base \<ci-image\> build-base_ to download it.<br/>
 Run _./vs-image.sh show-images_ again. It should show the downloaded image on the system.
 
 ### Build the image
