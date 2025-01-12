@@ -2,7 +2,7 @@ Please update the following when changing the version of Vega Strike:
 
 - Path for saved files (README.md, presently line 567)
 - Man Pages (doc/man)
-- CMake Build (engine/CMakeLists.txt)
+- CMake Build (CMakeLists.txt)
 - Engine Spec File (engine/vegastrike.spec)
 - Engine Setup (engine/setup/src/include/display.h)
 - Script Installer (script/install)
