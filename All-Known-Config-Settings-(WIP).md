@@ -165,7 +165,6 @@
 | graphics     | hud        | drawLineToTarget                           | bool      | false                                              |
 | graphics     | hud        | drawLineToTargetsTarget                    | bool      | false                                              |
 | graphics     | hud        | drawNavSymbol                              | bool      | false                                              |
-| graphics     | hud        | drawNavSymbol                              | bool      | false                                              |
 | graphics     | hud        | DrawTacticalTarget                         | bool      | false                                              |
 | graphics     | hud        | DrawTargettingBoxes                        | bool      | true                                               |
 | graphics     | hud        | DrawTargettingBoxesInside                  | bool      | true                                               |
