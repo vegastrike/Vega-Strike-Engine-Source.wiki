@@ -14,13 +14,14 @@ Additional work we'd like to do but has not been assigned to a release target ye
   - Vega Strike Engine and Assets will be able to be released on separate intervals after this.
 
 ## Release 0.10.0
-[Milestone]() TDB
+[Milestone](https://github.com/vegastrike/Vega-Strike-Engine-Source/milestone/7)
 Theme: TBD
 
 Goals:
 - TBD
 - General improvements
 - More refactoring
+  - Start breaking down the code base into discrete libraries
 
 Notes:
 - TBD
@@ -32,6 +33,8 @@ Theme: Error Handling
 Goals:
 - Start building error handling on the C/C++ side; possibly expose it to the Python side (though that may get delayed to 0.10.0)
 - General improvements
+  - Updated to SDL2
+  - Python3 Native
 - More refactoring
 
 Notes:
