@@ -15,10 +15,10 @@ Additional work we'd like to do but has not been assigned to a release target ye
 
 ## Release 0.10.0
 [Milestone](https://github.com/vegastrike/Vega-Strike-Engine-Source/milestone/7)
-Theme: TBD
+Theme: One Config to Rule Them All
 
 Goals:
-- TBD
+- Update the configuration and bring it back under a centralized control with new and better tooling
 - General improvements
 - More refactoring
   - Start breaking down the code base into discrete libraries
