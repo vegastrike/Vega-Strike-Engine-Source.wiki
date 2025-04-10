@@ -18,7 +18,7 @@ Additional work we'd like to do but has not been assigned to a release target ye
 Theme: Saved Games
 
 Goals:
-- New Saved Game Format (#169)
+- New Saved Game Format ([#169](https://github.com/vegastrike/Vega-Strike-Engine-Source/issues/169))
 
 Notes:
 - TBD
