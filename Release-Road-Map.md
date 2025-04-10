@@ -13,6 +13,16 @@ Additional work we'd like to do but has not been assigned to a release target ye
 - Officially reverse the relationship between the Vega Strike Engine (https://github.com/vegastrike/Vega-Strike-Engine-Source) and Game Assets for Vega Strike: UtCS.
   - Vega Strike Engine and Assets will be able to be released on separate intervals after this.
 
+## Release 0.11.0
+[Milestone](https://github.com/vegastrike/Vega-Strike-Engine-Source/milestone/8)
+Theme: Saved Games
+
+Goals:
+- New Saved Game Format (#169)
+
+Notes:
+- TBD
+
 ## Release 0.10.0
 [Milestone](https://github.com/vegastrike/Vega-Strike-Engine-Source/milestone/7)
 Theme: One Config to Rule Them All
