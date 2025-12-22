@@ -15,13 +15,15 @@ Additional work we'd like to do but has not been assigned to a release target ye
 
 ## Release 0.11.0
 [Milestone](https://github.com/vegastrike/Vega-Strike-Engine-Source/milestone/8)
-Theme: Saved Games
+Theme: Saved Games, Input Eventing, & Time Management
 
 Goals:
 - New Saved Game Format ([#169](https://github.com/vegastrike/Vega-Strike-Engine-Source/issues/169))
+- Updating how the Vega Strike Engine manages its internal clock for time management
+- Migrating to an Input Event management system
 
 Notes:
-- TBD
+- With the input event management system keyboard, mouse, joystick, etc events will be read by the input event management system which will then output events for the engine and game to operate on, abstracting away from specific types of input devices throughout the code.
 
 ## Release 0.10.0
 [Milestone](https://github.com/vegastrike/Vega-Strike-Engine-Source/milestone/7)
@@ -32,6 +34,7 @@ Goals:
 - General improvements
 - More refactoring
   - Start breaking down the code base into discrete libraries
+- SDL3 and imGUI
 
 Notes:
 - TBD
