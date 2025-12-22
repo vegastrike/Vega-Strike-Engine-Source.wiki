@@ -32,9 +32,9 @@ Theme: One Config to Rule Them All
 Goals:
 - Update the configuration and bring it back under a centralized control with new and better tooling
 - General improvements
+  - Updated to SDL3 and imGUI
 - More refactoring
   - Start breaking down the code base into discrete libraries
-- SDL3 and imGUI
 
 Notes:
 - TBD
