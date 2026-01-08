@@ -16,14 +16,13 @@ Vega Strike currently supports the following compiler environments:
   - (Various versions)
 - Clang
   - Versions: TBD
-- XCode (Clang on Mac OS X)
+- XCode (Clang on macOS)
   - Version: TBD
 - Microsoft Visual C/C++:
   - MSVC 16 2019, targeting x86_64
   - MSVC 17 2022, targeting x86_64
 
 Compiler version requirements will generally be decided according to the oldest platform supported and the compilers available on it.
-For example, Ubuntu 16.04 LTS provides the GCC 5.3 compiler therefore our code must be compatible with GCC 5.3 even if newer compilers have nifty features we might like.  
 
 ## Supported Platforms
 
@@ -31,35 +30,29 @@ Vega Strike currently supports the following platforms:
 
 - Linux Distributions:
   - [Debian](https://wiki.debian.org/DebianReleases)
-    - Debian 10 ("buster") / CMake 3.13 (CMake 3.18 available from buster-backports)
-    - Debian 11 ("bullseye") / CMake 3.18 (CMake 3.25 available from bullseye-backports)
-    - Debian 12 ("bookworm") (WIP) / CMake 3.25
+    - Debian 12 ("bookworm") / CMake 3.25
+    - Debian 13 ("trixie") / CMake 3.31
   - [Ubuntu](https://wiki.ubuntu.com/Releases)
-    - Ubuntu 18.04 LTS ("Bionic") / pip-installed CMake (3.25?)
-    - Ubuntu 20.04 LTS ("Focal") / CMake 3.16
-    - Ubuntu 22.04 ("Jammy") / CMake 3.22
+    - Ubuntu 24.04 ("Noble") / CMake 3.28
+    - Ubuntu 25.10 ("Questing") / CMake 3.31
   - [Linux Mint](https://linuxmint.com/download_all.php)
-    - Linux Mint 20 / CMake 3.16
-    - Linux Mint 21 (add?) / CMake 3.22
+    - Linux Mint Wilma / CMake 3.28
+    - Linux Mint Zara / CMake 3.28
   - [Fedora](https://fedoraproject.org/wiki/Fedora_Release_Life_Cycle)
-    - 36 / CMake 3.22
-    - 37 (WIP) / CMake 3.24
+    - 42 / CMake 3.31
+    - 43 / CMake 3.31
   - [Red Hat](https://access.redhat.com/product-life-cycles)
-    - RHEL 8.5 (WIP) / CMake 3.20?
-    - RHEL 8.6 (WIP) / CMake which version?
-    - RHEL 9.0 (WIP) / CMake which version?
+    - RHEL 9.7 / CMake 3.26
+    - RHEL 10.1 / CMake 3.30
   - [RockyLinux](https://wiki.rockylinux.org/rocky/version/)
-    - 8.5 (WIP) / CMake 3.20
-    - 8.6 (WIP) / CMake which version?
-    - 9.0 (WIP) / CMake which version?
+    - 9.7 / CMake 3.26
+    - 10.1 / CMake 3.30
   - [OpenSuSe](https://en.opensuse.org/Lifetime)
-    - Leap 15.2 / CMake which version?
-    - Leap 15.3 / CMake 3.17
-    - Leap 15.4 / CMake which version?
-- MacOS
-  - OS X 10.13 - High Sierra (builds, but not yet fully supported; no CI)
-  - OS X 10.14 - Mojave (should build, but not yet fully supported; no CI)
-  - OS X 10.15 - Catalina (builds, has CI, but not yet fully supported)
+    - Leap 15.6 / CMake 3.28
+    - Leap 16.0 / CMake 3.31
+- macOS
+  - macOS 14 (Intel) - should build; no CI
+  - macOS 15 (Intel) - builds; have in CI
 - [Microsoft Windows](https://docs.microsoft.com/en-us/lifecycle/faq/windows)
   - Windows 10
   - Windows 11
@@ -92,14 +85,14 @@ Please see the Release Life Cycle Policies of the Linux Distributions for more i
 - [Red Hat](https://access.redhat.com/product-life-cycles)
 - [Ubuntu](https://wiki.ubuntu.com/Releases)
 
-### Mac OS X
+### macOS
 
-Apple does not publish specific support policies for Mac OS X. However, it is normal for only the current version and its last two predecessors to be supported by software vendors. As Vega Strike uses Homebrew for dependencies on Mac OS X we will also follow their support cycle for versions of Mac OS X.
+Apple does not publish specific support policies for macOS. However, it is normal for only the current version and its last two predecessors to be supported by software vendors. As Vega Strike uses Homebrew for dependencies on macOS we will also follow their support cycle for versions of macOS.
 
-For more information please see the [HomeBrew Mac OS X Support Policy](https://docs.brew.sh/Installation#macos-requirements).
+For more information please see the [HomeBrew macOS Support Policy](https://docs.brew.sh/Installation#macos-requirements).
 
 ### Windows
 
-Microsoft Windows will be supported according to the normal support cycle for every day users of Windows. Once a version of Windows reaches the end of Mainstream support then Vega Strike will also drop support for it.
+Microsoft Windows will be supported according to the normal support cycle for everyday users of Windows. Once a version of Windows reaches the end of Mainstream support then Vega Strike will also drop support for it.
 
 For more information please see [Microsoft's Windows Life Cycle Support Policy](https://docs.microsoft.com/en-us/lifecycle/faq/windows).
