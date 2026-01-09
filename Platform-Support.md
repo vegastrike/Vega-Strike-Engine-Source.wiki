@@ -35,6 +35,7 @@ Vega Strike currently supports the following platforms:
   - [Ubuntu](https://wiki.ubuntu.com/Releases)
     - Ubuntu 24.04 ("Noble") / CMake 3.28
     - Ubuntu 25.10 ("Questing") / CMake 3.31
+    - NOTE: Ubuntu 22.04 ("Jammy") is an LTS release and supported by Canonical until 2027. However our dependencies are no longer available on it as of version 0.10.x, possibly even 0.9.x. As such we are no longer supporting 22.04 LTS as a base release.
   - [Linux Mint](https://linuxmint.com/download_all.php)
     - Linux Mint Wilma / CMake 3.28
     - Linux Mint Zara / CMake 3.28
